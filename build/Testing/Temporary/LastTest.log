@@ -1,0 +1,33 @@
+Start testing: Dec 28 21:16 IST
+----------------------------------------------------------
+1/1 Testing: minicc_tests
+1/1 Test: minicc_tests
+Command: "/Users/arnabbarman/Desktop/compiler/build/minicc_tests"
+Directory: /Users/arnabbarman/Desktop/compiler/build
+"minicc_tests" start time: Dec 28 21:16 IST
+Output:
+----------------------------------------------------------
+30
+[PASS] Lexer tokenizes declarations and operators
+[PASS] Lexer reports unterminated strings
+[PASS] Parser builds AST and semantic analysis accepts valid expressions
+[PASS] Semantic analysis rejects incompatible declarations
+[PASS] Semantic analysis rejects duplicate declarations
+[PASS] Valid program passes semantic analysis
+[PASS] C code generator emits main and output
+[PASS] IR generator emits declarations
+[PASS] Generated C compiles with the system compiler
+[PASS] Generated C executable runs
+[PASS] Functions, parameters, returns, and calls work together
+[PASS] Parser handles nested control-flow blocks
+[PASS] Semantic analysis rejects incorrect return types
+Failures: 0
+<end of output>
+Test time =   0.45 sec
+----------------------------------------------------------
+Test Passed.
+"minicc_tests" end time: Dec 28 21:16 IST
+"minicc_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 28 21:16 IST

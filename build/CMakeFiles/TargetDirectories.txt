@@ -1,0 +1,6 @@
+/Users/arnabbarman/Desktop/compiler/build/CMakeFiles/minicc_lib.dir
+/Users/arnabbarman/Desktop/compiler/build/CMakeFiles/minicc.dir
+/Users/arnabbarman/Desktop/compiler/build/CMakeFiles/minicc_tests.dir
+/Users/arnabbarman/Desktop/compiler/build/CMakeFiles/test.dir
+/Users/arnabbarman/Desktop/compiler/build/CMakeFiles/edit_cache.dir
+/Users/arnabbarman/Desktop/compiler/build/CMakeFiles/rebuild_cache.dir
